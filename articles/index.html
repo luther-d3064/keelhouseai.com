@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-L0D5EY8HG0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-L0D5EY8HG0', { allow_google_signals: false, allow_ad_personalization_signals: false });
+  </script>
+  <script>
+    document.addEventListener('click', function (event) {
+      var el = event.target;
+      if (!el) return;
+      if (el.nodeType !== 1) el = el.parentElement;
+      if (!el || typeof el.closest !== 'function') return;
+      var link = el.closest('a');
+      if (!link) return;
+      var href = link.href || '';
+      var eventName = '';
+      if (href.indexOf('buy.stripe.com/9B6bIUfsPeEP06MdyA63K00') !== -1) {
+        eventName = 'quickstart_checkout_click';
+      } else if (href.indexOf('calendar.app.google/DQtsu7BLw8Nr7i2f9') !== -1) {
+        eventName = 'booking_click';
+      }
+      if (!eventName || typeof gtag !== 'function') return;
+      gtag('event', eventName, { page_path: location.pathname, link_url: href });
+    });
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Writing | Keelhouse</title>
+  <meta name="description" content="Notes from Luther D. Cline on running a small team of AI assistants for Keelhouse: one job per bot, a record of what it did, and decisions that stay with him.">
+  <meta name="author" content="Luther D. Cline">
+  <link rel="canonical" href="https://keelhouseai.com/articles/">
+  <meta name="theme-color" content="#0f2a3d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Writing | Keelhouse">
+  <meta property="og:description" content="Notes from Luther D. Cline on running a small team of AI assistants for Keelhouse: one job per bot, a record of what it did, and decisions that stay with him.">
+  <meta property="og:url" content="https://keelhouseai.com/articles/">
+  <meta property="og:site_name" content="Keelhouse">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Writing | Luther D. Cline">
+  <meta name="twitter:description" content="Notes from Luther D. Cline on running a small team of AI assistants for Keelhouse: one job per bot, a record of what it did, and decisions that stay with him.">
+  <link rel="alternate" type="application/rss+xml" title="Keelhouse" href="https://keelhouseai.com/feed.xml">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "Blog", "name": "Writing", "url": "https://keelhouseai.com/articles/", "author": {"@type": "Person", "name": "Luther D. Cline", "url": "https://keelhouseai.com/"}}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Keelhouse home">
+        <img src="../assets/logo.svg" alt="" width="36" height="36">
+        <span class="brand-name">Keelhouse</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span><span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/articles/" aria-current="page">Writing</a>
+        <a class="btn btn-small" href="https://calendar.app.google/DQtsu7BLw8Nr7i2f9" target="_blank" rel="noopener">Book a free call</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="section writing">
+      <div class="container article-wrap">
+        <p class="eyebrow"><a href="/">Keelhouse</a></p>
+        <h1>Writing</h1>
+        <p class="writing-intro">How I run a small team of AI assistants: one job per bot, a record of what it did, and decisions that stay with me. This is part of <a href="/">Keelhouse</a>.</p>
+        <ol class="article-list">
+        <li>
+          <time datetime="2026-12-15">December 15, 2026</time>
+          <h2><a href="/articles/keep-each-bot-in-its-lane/">I run a team of about 18 AI bots. Here&#x27;s how I keep each one in its lane.</a></h2>
+          <p>When I tell people I run a team of about 18 AI bots, they picture chaos. Eighteen chatbots, all talking at once, all with opinions, all poking around my accounts.</p>
+        </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand brand-footer" href="/">
+        <img src="../assets/logo.svg" alt="" width="28" height="28">
+        <span>Keelhouse</span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="/">Home</a>
+        <a href="/articles/">Writing</a>
+        <a href="https://calendar.app.google/DQtsu7BLw8Nr7i2f9" target="_blank" rel="noopener">Contact</a>
+      </nav>
+      <p class="copyright">&copy; 2026 Keelhouse. All rights reserved.</p>
+      <p class="footer-note">Keelhouse, owned by Luther D. Cline.</p>
+    </div>
+  </footer>
+  <script src="../script.js" defer></script>
+</body>
+</html>
