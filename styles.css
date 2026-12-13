@@ -156,6 +156,7 @@ p{margin:0 0 1em}
 .offers-next{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:1.2rem}
 .offers-next .price{font-size:1.85rem}
 .signup-note{font-size:.9rem;color:var(--muted);margin:.85rem 0 0;max-width:36em;grid-area:note}
+.call-first{display:block;margin-top:.85rem;text-align:center;font-size:.95rem;font-weight:600}
 .offer-label{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--brass-d);margin-bottom:.5rem !important}
 .price{font-family:var(--serif);font-size:2.4rem;color:var(--navy) !important;font-weight:700;margin:.4rem 0 .2rem !important;line-height:1.1}
 .price .from,.price .unit{font-family:var(--sans);font-size:1rem;font-weight:500;color:var(--muted)}
